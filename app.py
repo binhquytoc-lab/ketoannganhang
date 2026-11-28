@@ -19,7 +19,7 @@ try:
 except Exception:
     st.warning("Không tìm thấy ảnh KETOAN.jpg. Hãy đặt ảnh cùng thư mục app.py.")
 
-st.title("💰 PHẦN MỀM TÍNH TIỀN GỬI TIẾT KIỆM - BINHQUYTOC")
+st.title("💰 PHẦN MỀM TÍNH TIỀN GỬI TIẾT KIỆM - TS. VŨ ĐỨC BÌNH")
 
 st.caption(
     "Ngày gửi được tính lãi | Ngày rút không tính lãi | "
